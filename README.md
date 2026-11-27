@@ -1,31 +1,53 @@
-# 💫 About Me:
-👩‍💻 About Me :<br><br>🔭 I’m currently working on<br>AI-assisted applications, automation workflows, IoT systems, and full-stack projects focused on real-world use cases.<br><br>👯 I’m looking to collaborate on<br>AI, automation agents, IoT, embedded systems, full-stack development, and innovation-driven hackathon projects.<br><br>🤝 I’m looking for help with<br>Designing scalable AI systems, agent-based workflows, and production-ready architectures.<br><br>🌱 I’m currently learning<br>Full-Stack Development, Data Structures & Algorithms, Generative AI, and AI-driven automation frameworks.<br><br>💬 Ask me about<br>Python, Java, SQL, frontend development, AI tools, automation agents, GitHub workflows, and project-based learning.<br><br>⚡ Fun fact<br>I enjoy building systems where AI, automation, and engineering come together to solve real problems.
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
+  <img alt="VARUNIKA : Full-Stack Developer in Training | Upskilling in-demand tech | Aspiring in AI | #Obession beats talent |
+🧠 I don’t just code—I engineer, iterate, evolve. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “Stop prompting. Start building intelligence.”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+</picture>
+</p>
 
+<p align="center"><b>VARUNIKA </b> · Full-Stack Developer in Training | Upskilling in-demand tech | Aspiring in AI | #Obession beats talent |
+🧠 I don’t just code—I engineer, iterate, evolve.</p>
+<p align="center"><a href="https://orcid.org/0009-0001-1961-0293"><img src="./assets/links/website.svg" alt="orcid.org" height="28"></a> <a href="mailto:varunika.b2007@gmail.com"><img src="./assets/links/email.svg" alt="varunika.b2007@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/varunika-b-7564a4326"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://www.instagram.com/valkyrie___82?igsh=a3h6bGt2NjM0Ynpx"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a></p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/varunika-b-7564a4326/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:varunika.b2007@gmail.com) 
+**In focus.** I'm an aspiring AI Engineer and builder passionate about turning complex ideas into intelligent, real-world systems. I work at the intersection of LLMs, Retrieval-Augmented Generation (RAG), Agentic AI, and full-stack development, focusing on building practical AI applications that solve meaningful problems. Currently pursuing Electronics and Communication Engineering (ECE '28) while continuously exploring the future of intelligent systems.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=plastic&logo=.net&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=plastic&logo=streamlit&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=plastic&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=plastic&logo=framer&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=plastic&logo=Twilio&logoColor=white) ![Prezi](https://img.shields.io/badge/Prezi-%23000000.svg?style=plastic&logo=Prezi&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Varun2871&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Varun2871&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Varun2871&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Currently hyperfocused on:** Currently exploring Agentic AI, advanced RAG architectures, Small Language Models (SLMs), and intelligent automation. Building AI-driven applications, experimenting with LLM-powered workflows, and strengthening my skills in designing, developing, and deploying production-oriented AI systems.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Varun2871&theme=dark&no-frame=true&no-bg=true&margin-w=4)
+#### Signal
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
+  <img alt="The last 365 days as a seismograph: 99 contributions on 15 active days. Longest streak 4 days, 0 stars, 1 followers, 2 years on GitHub. Languages: Python 77%, HTML 14%, Java 4%, C++ 4%, Shell 1%." src="./assets/adhd-signal-light.svg" width="100%">
+</picture>
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Varun2871&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<details>
+<summary><sub>Reading the signal</sub></summary>
 
----
-[![](https://visitcount.itsvg.in/api?id=Varun2871&icon=3&color=0)](https://visitcount.itsvg.in)
+- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day.
+- **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Thu).
+- **Counters:** longest streak, contributions in the last 12 months, active days, stars, followers and years on GitHub.
+- **Dopamine by source:** language share by bytes across public repositories.
+- **The opening shot:** autofocus hunts through the noise, then locks on. The out-of-focus lights behind it are the last 12 months, one per month; bigger and brighter means busier.
 
-  ## 💰 You can help me by Donating
- ![](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdTUwdm5jNGI3Ym91MW51a2tvdXNpZ3Z2Y3NuNDB2ODFrNXJocGdqdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/7kZE0z52Sd9zSESzDA/giphy.gif)
+<sub>ADHD isn’t a shortage of attention. Attention goes where interest is, and when it gets there it locks on hard. Artwork: original animated SVG, generated by README Templates · template: ADHD. Motion stops if your system asks for reduced motion.</sub>
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</details>
+
+#### Open tabs
+
+- `TAB 01` **[Network-Congestion-System](https://github.com/Varun2871/Network-Congestion-System)**  
+  <sub>Python</sub>
+- `TAB 02` **[Varunika-RHP-](https://github.com/Varun2871/Varunika-RHP-)**  
+  <sub>Java</sub>
+- `TAB 03` **[slm-get-fit](https://github.com/Varun2871/slm-get-fit)**  
+  <sub>Python</sub>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
+  <img alt="A film slate snaps shut: that's a wrap. Ideas are easy. building isn't. AI doesn't build itself. Engineers do." src="./assets/adhd-end-light.svg" width="100%">
+</picture>
+</p>
